@@ -1,0 +1,14 @@
+[project]
+name = "intermediate-04"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "google-genai>=1.50.1",
+    "jinja2>=3.1.6",
+    "langchain[openai]>=1.0.7",
+    "openai>=2.8.1",
+    "python-dotenv>=1.2.1",
+    "requests>=2.32.5",
+]
